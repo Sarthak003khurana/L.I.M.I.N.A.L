@@ -796,7 +796,7 @@ Distributed under the Apache 2.0 License. See `LICENSE` for more information.
 
 ```bibtex
 @software{liminal2026,
-  author = {Sarthak Khurana, Shivani Jindal},
+  author = {Sarthak Khurana},
   title = {L.I.M.I.N.A.L.: Linguistic Inference of Missing Information via Networked Agent Logic},
   year = {2026},
   url = {https://github.com/Sarthak003khurana/L.I.M.I.N.A.L}
